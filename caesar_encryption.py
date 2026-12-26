@@ -22,7 +22,7 @@ def ccipher(text, step): #ccipher stands for caesar cipher ...
     return ''.join(encrypted_text)
 
 
-str1 = input("Enter a string: ")
+plain_str = input("Enter a string: ")
 step = int(input("Enter the step (shift value): "))
-encrypted_str = ccipher(str1, step)
+encrypted_str = ccipher(plain_str, step)
 print("Encrypted string:", encrypted_str)
