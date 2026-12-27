@@ -3,15 +3,15 @@ def decrypt_caesar(text, step):
     decrypted_text = []
 
     for char in text:
-        if char.isupper():
+        if 'A' <= char <= 'Z':
             # Reverse shift for uppercase
             decrypted_char = chr((ord(char) - ord('A') - step) % 26 + ord('A'))
             decrypted_text.append(decrypted_char)
-        elif char.islower():
+        elif 'a' <= char <= 'z':
             # Reverse shift for lowercase
             decrypted_char = chr((ord(char) - ord('a') - step) % 26 + ord('a'))
             decrypted_text.append(decrypted_char)
-        elif char.isdigit():
+        elif '0' <= char <= '9':
             # Reverse shift for numbers
             decrypted_char = str((int(char) - step) % 10)
             decrypted_text.append(decrypted_char)
