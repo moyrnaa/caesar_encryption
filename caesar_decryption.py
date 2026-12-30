@@ -21,7 +21,9 @@ def decrypt_caesar(text, step):
 
     return ''.join(decrypted_text)
 
-encrypted_str = input("Enter encrypted string: ")
-step = int(input("Enter the step (shift used for encryption): "))
-decrypted_str = decrypt_caesar(encrypted_str, step)
-print("Decrypted string:", decrypted_str)
+
+if __name__ == "__main__":
+    encrypted_str = input("Enter encrypted string: ")
+    step = int(input("Enter the step (shift used for encryption): "))
+    decrypted_str = decrypt_caesar(encrypted_str, step)
+    print("Decrypted string:", decrypted_str)
