@@ -22,7 +22,8 @@ def ccipher(text, step): #ccipher stands for caesar cipher ...
     return ''.join(encrypted_text)
 
 
-plain_str = input("Enter a string: ")
-step = int(input("Enter the step (shift value): "))
-encrypted_str = ccipher(plain_str, step)
-print("Encrypted string:", encrypted_str)
+if __name__ == "__main__":
+    plain_str = input("Enter a string: ")
+    step = int(input("Enter the step (shift value): "))
+    encrypted_str = ccipher(plain_str, step)
+    print("Encrypted string:", encrypted_str)
